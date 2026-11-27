@@ -30,7 +30,7 @@ const VOICE_DIR = path.join(DSH_HOME, 'reed-pet-voices')
 const SPRITE_DIR = path.join(DSH_HOME, 'reed-pet-sprites')
 const WHALE_LEDGER = path.join(DSH_HOME, '.dshw-usage.json')
 const ROUTE = '/dsh-reed-pet'
-const VERSION = '1.0.0'
+const VERSION = '1.0.1'
 
 const BALANCE_URL = 'https://api.deepseek.com/user/balance'
 

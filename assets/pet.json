@@ -38,7 +38,7 @@
       "frames": 76,
       "duration": 3500,
       "loops": true,
-      "bytes": 1703512
+      "bytes": 2335510
     },
     "move": {
       "file": "base_move.webp",
@@ -57,7 +57,7 @@
       "frames": 33,
       "duration": 2070,
       "loops": true,
-      "bytes": 772680
+      "bytes": 1054140
     },
     "relax": {
       "file": "base_relax.webp",
@@ -76,7 +76,7 @@
       "frames": 241,
       "duration": 9000,
       "loops": true,
-      "bytes": 5621442
+      "bytes": 7659492
     },
     "sit": {
       "file": "base_sit.webp",
@@ -95,7 +95,7 @@
       "frames": 181,
       "duration": 7000,
       "loops": true,
-      "bytes": 3867144
+      "bytes": 5251534
     },
     "sleep": {
       "file": "base_sleep.webp",
@@ -114,7 +114,7 @@
       "frames": 181,
       "duration": 7000,
       "loops": true,
-      "bytes": 3252862
+      "bytes": 4444124
     },
     "special": {
       "file": "base_special.webp",
