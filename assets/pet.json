@@ -1,0 +1,139 @@
+{
+  "scale": 0.61404,
+  "charPx": 280.0,
+  "assets": {
+    "default": {
+      "file": "base_default.png",
+      "canvas": [
+        640,
+        640
+      ],
+      "box": [
+        149,
+        338,
+        648,
+        781
+      ],
+      "w": 306,
+      "h": 272,
+      "frames": 1,
+      "duration": 0,
+      "loops": true,
+      "bytes": 102183
+    },
+    "interact": {
+      "file": "base_interact.webp",
+      "canvas": [
+        640,
+        640
+      ],
+      "box": [
+        129,
+        339,
+        793,
+        788
+      ],
+      "w": 408,
+      "h": 276,
+      "frames": 76,
+      "duration": 3500,
+      "loops": true,
+      "bytes": 1703512
+    },
+    "move": {
+      "file": "base_move.webp",
+      "canvas": [
+        640,
+        640
+      ],
+      "box": [
+        256,
+        333,
+        651,
+        783
+      ],
+      "w": 243,
+      "h": 276,
+      "frames": 33,
+      "duration": 2070,
+      "loops": true,
+      "bytes": 772680
+    },
+    "relax": {
+      "file": "base_relax.webp",
+      "canvas": [
+        640,
+        640
+      ],
+      "box": [
+        120,
+        332,
+        791,
+        787
+      ],
+      "w": 412,
+      "h": 279,
+      "frames": 241,
+      "duration": 9000,
+      "loops": true,
+      "bytes": 5621442
+    },
+    "sit": {
+      "file": "base_sit.webp",
+      "canvas": [
+        640,
+        640
+      ],
+      "box": [
+        242,
+        441,
+        638,
+        887
+      ],
+      "w": 243,
+      "h": 274,
+      "frames": 181,
+      "duration": 7000,
+      "loops": true,
+      "bytes": 3867144
+    },
+    "sleep": {
+      "file": "base_sleep.webp",
+      "canvas": [
+        640,
+        640
+      ],
+      "box": [
+        291,
+        369,
+        905,
+        794
+      ],
+      "w": 377,
+      "h": 261,
+      "frames": 181,
+      "duration": 7000,
+      "loops": true,
+      "bytes": 3252862
+    },
+    "special": {
+      "file": "base_special.webp",
+      "canvas": [
+        640,
+        640
+      ],
+      "box": [
+        0,
+        0,
+        1000,
+        788
+      ],
+      "w": 614,
+      "h": 484,
+      "frames": 481,
+      "duration": 17000,
+      "loops": true,
+      "bytes": 12379378
+    }
+  }
+}

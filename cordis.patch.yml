@@ -1,0 +1,6 @@
+# dsh-reed-pet —— bundle patch
+# 把苇草桌宠的宿主行插入当前 profile 的配置树。
+- insert:
+    - id: dsh-reed-pet
+      name: dsh-reed-pet
+      config: {}

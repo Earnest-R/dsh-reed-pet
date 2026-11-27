@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Reed desktop pet",
+    "description": "A desktop pet living on the top edge of the chat composer. It idles, walks, sits with its legs over the edge, sleeps, and performs a special animation when left alone. Clicking plays an interaction and a line; hovering or clicking shows the balance, today's usage against budget, and peak/off-peak pricing, and each turn ends with a cost bubble. The settings panel on the composer's left edge edits lines, assigns a voice group to each line, imports voices, creates named voice groups, picks a startup voice, replaces the artwork for any of the seven states with your own gif/webp/png (with size and vertical offset), and sets the daily budget, balance warning threshold, and turn-cost notice. Balance is fetched directly from the DeepSeek account API and tracked locally; dsh-whale-widget is not required. It appears only on the conversation page."
+  }
+}
