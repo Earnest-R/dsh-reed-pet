@@ -590,10 +590,11 @@ window.__ModuleLoader__.load({
         if (roll < 0.52) {
           // 自动活动范围也限制在输入框内：按当前可见图像的左右边界留边，而不只是 mover 宽度。
           const limits = activityRef.current
+          const shift = (offsetRef.current && offsetRef.current.dx) || 0
           const minX = Math.max(0, -limits.leftRel)
           const maxX = Math.min(area.width, area.width - limits.rightRel)
-          const lo = Math.min(minX, maxX)
-          const hi = Math.max(minX, maxX)
+          const lo = Math.min(minX, maxX) - shift
+          const hi = Math.max(minX, maxX) - shift
           const target = lo + Math.random() * Math.max(0, hi - lo)
           walkTo(target, () => {
             if (Math.random() < 0.42) sit(6000 + Math.random() * 8000)
@@ -1290,7 +1291,12 @@ window.__ModuleLoader__.load({
         const baseLeft = xRef.current || 0
         const def = metaRef.current && metaRef.current.assets && metaRef.current.assets.default
         const defH = def ? (def.h / 2) * displayScale : baseHeight
-        const cx = Math.max(8, Math.min(area.width - 8, baseLeft + dx))
+        const limits = activityRef.current
+        const minX = Math.max(0, -limits.leftRel)
+        const maxX = Math.min(area.width, area.width - limits.rightRel)
+        const lo = Math.min(minX, maxX)
+        const hi = Math.max(minX, maxX)
+        const cx = Math.max(lo, Math.min(hi, baseLeft + dx))
         const minDy = Math.min(0, defH - area.top)
         const outDy = Math.max(minDy, Math.min(0, dy))
         return { dx: Math.round(cx - baseLeft), dy: Math.round(outDy) }
@@ -1432,9 +1438,15 @@ window.__ModuleLoader__.load({
           rightRel = leftRel + art.inner.width
         }
         activityRef.current = { leftRel, rightRel }
-        const minX = Math.max(0, -leftRel)
-        const maxX = Math.min(anchor.width, anchor.width - rightRel)
-        if (maxX < minX) return
+        const shift = (offsetRef.current && offsetRef.current.dx) || 0
+        const minX = Math.max(0, -leftRel) - shift
+        const maxX = Math.min(anchor.width, anchor.width - rightRel) - shift
+        if (maxX < minX) {
+          const fallback = anchor.width / 2 - shift
+          xRef.current = fallback
+          setX(fallback)
+          return
+        }
         const current = xRef.current
         if (current == null) return
         if (current < minX || current > maxX) {
@@ -1442,7 +1454,7 @@ window.__ModuleLoader__.load({
           xRef.current = next
           setX(next)
         }
-      }, [pose, width, height, anchor, sprite && sprite.file, art && art.url])
+      }, [pose, width, height, anchor, sprite && sprite.file, art && art.url, offset.dx])
       const sitOffset = (pose === 'sit' ? height * sitRatio : 0) + offsetRef.current.dy
       const showNotice = notice !== ''
       const showSpeech = !showNotice && bubbleOpen && line !== ''

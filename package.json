@@ -1,6 +1,6 @@
 {
   "name": "dsh-reed-pet",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "description": "明日方舟小人桌宠：挂在对话输入框上边框的活动桌宠，带回互动动作、台词、逐条语音、开机语音、可替换的小人形象、峰谷时段、今日预算与每轮消耗；独立查 DeepSeek 余额，替代 dsh-whale-widget。",
   "type": "module",
